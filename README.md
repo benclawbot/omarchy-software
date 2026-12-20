@@ -1,6 +1,6 @@
 # omarchy-software
 
-![Omarchy Software · Project House](assets/project-house-hero.svg)
+![Omarchy Software · Project House](assets/project-house-creative-hero.webp)
 
 
 A native GUI package manager for [Omarchy](https://github.com/omarchy/omarchy). Built with a Rust package worker and a Qt6 Quick/QML interface.
