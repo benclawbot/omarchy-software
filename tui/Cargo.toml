@@ -12,5 +12,5 @@ path = "src/main.rs"
 
 [dependencies]
 alpm = "5"
-cursive = { version = "0.20", default-features = false, features = ["termion-backend"] }
+cursive = { version = "0.21", default-features = false, features = ["termion-backend"] }
 tokio = { version = "1", features = ["process"] }
